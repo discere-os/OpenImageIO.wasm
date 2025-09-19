@@ -1,13 +1,18 @@
+# @discere-os/OpenImageIO.wasm
+
+WebAssembly port of OpenImageIO - Professional image I/O library with comprehensive format support, SIMD optimizations, and advanced image processing capabilities for VFX and animation workflows.
+
+[![CI/CD](https://github.com/discere-os/discere-nucleus/actions/workflows/OpenImageIO-wasm-ci.yml/badge.svg)](https://github.com/discere-os/discere-nucleus/actions)
+[![JSR](https://jsr.io/badges/@discere-os/OpenImageIO.wasm)](https://jsr.io/@discere-os/OpenImageIO.wasm)
+[![npm version](https://badge.fury.io/js/@discere-os%2FOpenImageIO.wasm.svg)](https://badge.fury.io/js/@discere-os%2FOpenImageIO.wasm)
+[![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE.md)
+[![Status](https://img.shields.io/badge/status-alpha-orange.svg)](https://github.com/discere-os/discere-nucleus)
+
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright Contributors to the OpenImageIO Project. -->
 <p align="center">
   <img src="ASWF/logos/openimageio-horizontal-gradient.png">
 </p>
-
-[![License](https://img.shields.io/badge/license-Apache2.0-blue.svg?style=flat-square)](https://github.com/AcademySoftwareFoundation/OpenImageIO/blob/main/LICENSE.md)
-[![CI](https://github.com/AcademySoftwareFoundation/OpenImageIO/actions/workflows/ci.yml/badge.svg)](https://github.com/AcademySoftwareFoundation/OpenImageIO/actions/workflows/ci.yml)
-[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/2694/badge)](https://bestpractices.coreinfrastructure.org/projects/2694)
-[![latest packaged version(s)](https://repology.org/badge/latest-versions/openimageio.svg)](https://repology.org/project/openimageio/versions)
 
 
 Introduction
@@ -167,3 +172,21 @@ pull request (PR) mechanism.
 * Biweekly Technical Steering Committee (TSC) Zoom meetings are on the [ASWF
   Calendar](https://calendar.openimageio.org) (click on the OpenImageIO
   meeting entries, every second Monday, to get the Zoom link, anyone may join)
+
+
+## 💖 Support This Work
+
+This WebAssembly port is part of a larger effort to bring professional desktop applications to browsers with native performance.
+
+**👨‍💻 About the Maintainer**: [Isaac Johnston (@superstructor)](https://github.com/superstructor) - Building foundational browser-native computing infrastructure through systematic C/C++ to WebAssembly porting.
+
+**📊 Impact**: 70+ open source WASM libraries enabling professional applications like Blender, GIMP, and scientific computing tools to run natively in browsers.
+
+**🚀 Your Support Enables**:
+- Continued maintenance and updates
+- Performance optimizations
+- New library ports and integrations
+- Documentation and tutorials
+- Cross-browser compatibility testing
+
+**[💖 Sponsor this work](https://github.com/sponsors/superstructor)** to help build the future of browser-native computing.
